@@ -1,5 +1,11 @@
-> Opk is currently in active development and is not available for use.
-> However, try out the magic with our [TS-based package.json](https://github.com/opk-pm/TsPkg)!
+### Quick Start
+```shell
+# don't forget to install Node, NPM, and Bun!
+# then,
+npm i -g opk-pm
+mkdir my-project; cd my-project
+opk init
+```
 
 ## Opk
 **Opk** is a unified package management workflow that sits on top of existing ecosystems like npm, Bun, pnpm, Yarn, and Deno. 
